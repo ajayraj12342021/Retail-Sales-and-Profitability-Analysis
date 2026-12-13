@@ -1,31 +1,35 @@
-# Retail Sales and Profitability Analysis
+# 📊 Retail Sales and Profitability Analysis
 
-## Project Overview
-This project focuses on analysing retail sales data to understand business performance, profitability, customer behaviour, and sales trends.
+An end-to-end data analytics project focused on analysing retail sales, profitability, customer segments, regional performance, and business trends using **Python, Excel, and Power BI**.
 
-The main objective is to identify important business insights through data analysis and visualisation using Python, Microsoft Excel, and Power BI.
+The project transforms raw retail data into meaningful business insights through data cleaning, exploratory data analysis, KPI calculations, visualisations, and interactive dashboards.
 
-## Objectives
-- Analyse overall sales and profit performance.
-- Identify the best-performing product categories and regions.
-- Understand customer segment performance.
-- Analyse monthly and yearly sales trends.
-- Identify profitable and loss-making subcategories.
-- Understand the relationship between discounts and profitability.
-- Present business insights through interactive dashboards.
+## 🎯 Project Objectives
 
-## Tools & Technologies
-- **Python:** Data analysis and manipulation.
-- **Pandas:** Data cleaning and analysis.
-- **NumPy:** Numerical calculations.
-- **Matplotlib:** Data visualisation.
-- **Seaborn:** Statistical visualisation.
-- **Microsoft Excel:** PivotTables, KPI analysis and charts.
-- **Power BI:** Interactive dashboards and business reporting.
+- Analyse overall sales, profit, and business performance.
+- Identify top-performing product categories and regions.
+- Evaluate customer segment performance.
+- Understand monthly and yearly sales trends.
+- Identify profitable and loss-making product subcategories.
+- Analyse the relationship between discounts and profitability.
+- Develop actionable business recommendations.
 
-## Project Structure
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Python | Data analysis and manipulation |
+| Pandas | Data cleaning and analysis |
+| NumPy | Numerical analysis |
+| Matplotlib | Data visualisation |
+| Seaborn | Statistical visualisation |
+| Microsoft Excel | PivotTables, KPI analysis and charts |
+| Power BI | Interactive dashboards and reporting |
+
+## 📁 Project Structure
+
 ```text
-RetailSales_And_ProfitabilityAnalysis/
+Retail-Sales-and-Profitability-Analysis/
 │
 ├── dataset/
 │   ├── raw_data/
@@ -46,92 +50,108 @@ RetailSales_And_ProfitabilityAnalysis/
 │   └── dashboard_screenshots/
 │
 ├── reports/
-│   └── business_insights.md
+│   ├── business_insights.md
+│   └── visualizations/
 │
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
 
-## Analysis Performed
+## 📈 Analysis Performed
 
-### 1. Python Analysis
-- Explored the dataset and checked its structure.
+### 1. Python Data Analysis
+- Explored dataset structure, columns and data types.
 - Identified missing values and duplicate records.
-- Cleaned and prepared data for analysis.
-- Performed sales, profit and quantity analysis.
-- Analysed category, region and customer segment performance.
-- Created visualisations to understand business trends.
-
-### 2. Excel Analysis
-- Created PivotTables for different business categories.
-- Analysed sales by category, region and segment.
+- Cleaned and prepared datasets for analysis.
+- Analysed sales, profit and quantity.
+- Evaluated category, regional and customer segment performance.
 - Performed monthly and yearly sales analysis.
-- Created KPI calculations.
-- Designed charts to present important findings.
+- Created visualisations using Matplotlib and Seaborn.
+
+### 2. Microsoft Excel Analysis
+- Created PivotTables for sales and profit analysis.
+- Analysed category, region and customer segment performance.
+- Performed monthly and yearly sales analysis.
+- Calculated important business KPIs.
+- Created charts to identify business trends.
 
 ### 3. Power BI Dashboard
-Created an interactive dashboard with three pages:
 
-**Page 1: Sales Overview**
-- Total Sales
-- Total Profit
-- Total Orders
-- Total Customers
+Developed an interactive dashboard consisting of three pages:
+
+**Sales Overview**
+- Total Sales and Total Profit
+- Total Orders and Customers
 - Average Order Value
 - Profit Margin
-- Sales and profit comparisons
+- Sales and Profit Performance
 
-**Page 2: Sales Performance**
-- Yearly sales trends
-- Sales by customer segment
-- Sales by shipping mode
-- Monthly sales distribution
-- Sales by city
-- Sales by category
+**Sales Performance**
+- Yearly Sales Trends
+- Monthly Sales Distribution
+- Sales by Customer Segment
+- Sales by Shipping Mode
+- Sales by City and Category
 
-**Page 3: Profitability Analysis**
+**Profitability Analysis**
 - Total Profit
 - Average Discount
 - Profit Margin
-- Profit by subcategory
-- Discount vs Profit analysis
-- Profit by category
+- Profit by Subcategory
+- Discount vs Profit
+- Profit by Category
 
-## Key Performance Indicators
+## 📊 Key Performance Indicators
 
-| KPI | Value |
+| KPI | Result |
 |---|---:|
 | Total Sales | $2,326,534.35 |
 | Total Profit | $292,296.81 |
 | Total Orders | 5,111 |
 | Total Customers | 804 |
-| Total Quantity | 38,654 |
+| Total Quantity Sold | 38,654 |
 | Profit Margin | 12.56% |
 | Average Order Value | $455.20 |
 | Average Discount | 15.54% |
 
-## Key Business Insights
-- Technology generated the highest sales and profit among the three categories.
-- The West region recorded the highest sales and profit.
-- Consumer customers contributed the largest share of sales.
-- November recorded the highest monthly sales.
-- Sales increased considerably in 2025 and 2026.
-- Copiers were among the most profitable subcategories.
-- Tables recorded the highest loss among the analysed subcategories.
+## 💡 Key Business Insights
+
+- **Technology** generated the highest sales and profit among the three product categories.
+- The **West region** recorded the highest sales and profit.
+- The **Consumer segment** contributed the largest share of sales.
+- **November** recorded the highest monthly sales.
+- Sales and profit showed strong growth in 2025 and 2026.
+- **Copiers** generated the highest profit among the analysed subcategories.
+- **Tables** recorded the highest loss.
 - Higher discounts showed a negative association with profitability.
 
-## Recommendations
-- Focus on high-performing categories such as Technology.
-- Review pricing and discount strategies to improve profitability.
-- Investigate loss-making subcategories, especially Tables.
-- Maintain inventory for products with strong sales.
-- Focus on customer segments and regions with better performance.
+## 📌 Business Recommendations
 
-## Project Outcome
-This project helped develop practical skills in data cleaning, exploratory data analysis, business intelligence, data visualisation, and interpreting business performance.
+- Focus on high-performing categories, particularly Technology.
+- Review discount strategies to maintain healthy profit margins.
+- Investigate loss-making subcategories such as Tables.
+- Improve profitability in regions with comparatively lower returns.
+- Prepare inventory and marketing campaigns for high-sales months.
+- Focus on customer segments that contribute strongly to business performance.
 
-It demonstrates how raw retail data can be converted into meaningful insights that support better business decisions.
+## 📚 Skills Demonstrated
 
-## Author
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Manipulation using Pandas
+- Numerical Analysis using NumPy
+- Data Visualisation
+- Excel PivotTables and KPI Analysis
+- Power BI Dashboard Development
+- Business Intelligence
+- Data Interpretation and Storytelling
+
+## 👨‍💻 Author
+
 **Ajay Raj Chauhan**
+
+GitHub: [@ajayraj12342021](https://github.com/ajayraj12342021)
+
+**Project Repository:** [Retail Sales and Profitability Analysis](https://github.com/ajayraj12342021/Retail-Sales-and-Profitability-Analysis)
+
