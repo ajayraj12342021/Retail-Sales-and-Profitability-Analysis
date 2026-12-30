@@ -12,8 +12,7 @@ people = people.drop_duplicates()
 returns = returns.drop_duplicates()
 
 # Handle missing values
-orders["Postal Code"] = orders["Postal Code"].fillna(0)
-
+orders["Postal Code"] = orders["Postal Code"].astype("string")
 # Convert date columns
 orders["Order Date"] = pd.to_datetime(orders["Order Date"])
 orders["Ship Date"] = pd.to_datetime(orders["Ship Date"])
