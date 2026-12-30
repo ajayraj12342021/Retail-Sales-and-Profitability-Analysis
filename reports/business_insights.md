@@ -1,248 +1,326 @@
-Business Insights – Retail Sales and Profitability Analysis
-1. Introduction
+# Business Insights – Retail Sales and Profitability Analysis
 
-This project analyses retail sales and profitability data to understand business performance, identify profitable product categories, evaluate regional performance and discover areas that need improvement.
+## 1. Introduction
+
+This project analyses retail sales and profitability data to evaluate overall business performance, identify profitable product categories, compare regional performance, understand customer segments and discover opportunities for improvement.
 
 The analysis was performed using Python, Pandas, NumPy, Microsoft Excel and Power BI.
 
-The main objective is to convert raw retail data into meaningful business insights that can support better decision-making.
+The main objective is to transform raw retail data into meaningful business insights that can support better business decisions.
 
-2. Dataset Overview
+## 2. Dataset Overview
 
 The analysis is based on the Sample Superstore dataset.
 
-Dataset Information	Value
-Total Records	10,194
-Total Columns	21
-Total Orders	5,111
-Total Customers	804
-Unique Products (Product ID)	1,862
-Date Range	Jan 2023 – Dec 2026
-Duplicate Records	0
-Missing Postal Codes	0
+| Dataset Information | Value |
+|---|---:|
+| Total Records | 10,194 |
+| Total Columns | 21 |
+| Total Orders | 5,111 |
+| Total Customers | 804 |
+| Unique Products (Product ID) | 1,862 |
+| Date Range | January 2023 – December 2026* |
+| Duplicate Records | 0 |
+| Missing Postal Codes | 0 |
 
-Data Quality Observation:
+**Data Quality Observations:**
 
-The raw dataset has no missing postal codes, and no duplicate records were found.
+- No duplicate records were identified in the raw Orders dataset.
+- No missing postal codes were found.
+- Date columns were converted into appropriate datetime formats.
+- Text columns were cleaned by removing unnecessary leading and trailing spaces.
 
-3. Overall Business Performance
+*The date range should be confirmed against the minimum and maximum Order Date values in the actual raw dataset before publishing this report.*
 
-The business generated total sales of $2,326,534.35 and total profit of $292,296.81.
+## 3. Overall Business Performance
 
-Key Performance Indicators
-KPI	Value
-Total Sales	$2,326,534.35
-Total Profit	$292,296.81
-Total Quantity Sold	38,654
-Total Orders	5,111
-Total Customers	804
-Profit Margin	12.56%
-Average Order Value	$455.20
-Average Discount	15.54%
+The business generated approximately $2.33 million in sales and $292,296.81 in total profit.
 
-Business Insight:
+### Key Performance Indicators
 
-The business generated more than $2.32 million in sales with a profit margin of 12.56%. This means the business earned approximately $12.56 in profit for every $100 in sales.
+| KPI | Value |
+|---|---:|
+| Total Sales | $2,326,534.35 |
+| Total Profit | $292,296.81 |
+| Total Quantity Sold | 38,654 |
+| Total Orders | 5,111 |
+| Total Customers | 804 |
+| Profit Margin | 12.56% |
+| Average Order Value | $455.20 |
+| Average Discount | 15.54% |
 
-The results show a positive overall business performance, although profitability can be improved in certain product categories and regions.
+### Business Insights
 
-4. Sales and Profit by Category
+- The business generated more than $2.32 million in total sales.
+- The overall profit margin was 12.56%, meaning approximately $12.56 in profit was generated for every $100 in sales.
+- The business served 804 unique customers across 5,111 orders.
+- Although overall performance was profitable, differences in category, regional and product-level profitability indicate opportunities for improvement.
+
+### Recommendation
+
+The business should maintain its overall sales performance while focusing on improving profitability in weaker categories, regions and product subcategories.
+
+## 4. Sales and Profit by Category
 
 The dataset contains three main product categories.
 
-Category	Sales	Profit	Profit Margin
-Furniture	$754,747.76	$19,730.00	2.61%
-Office Supplies	$731,893.31	$126,023.44	17.22%
-Technology	$839,893.28	$146,543.38	17.45%
+| Category | Sales | Profit | Profit Margin |
+|---|---:|---:|---:|
+| Furniture | $754,747.76 | $19,730.00 | 2.61% |
+| Office Supplies | $731,893.31 | $126,023.44 | 17.22% |
+| Technology | $839,893.28 | $146,543.38 | 17.45% |
 
-Business Insights:
+### Business Insights
 
-Technology generated the highest sales and profit among all three categories.
-Office Supplies generated slightly lower sales than Furniture but significantly higher profit.
-Furniture had a profit margin of only 2.61%, which is much lower than the other categories.
-Furniture profitability needs attention despite its considerable sales contribution.
+- Technology generated the highest sales and profit among all three categories.
+- Office Supplies generated slightly lower sales than Furniture but significantly higher profit.
+- Furniture had the lowest profit margin at only 2.61%.
+- Furniture contributed substantial sales but converted a relatively small proportion of those sales into profit.
+- Technology and Office Supplies were considerably more profitable than Furniture.
 
-Recommendation:
+### Recommendations
 
-The business should continue focusing on Technology and Office Supplies while reviewing the pricing, discount strategies and costs associated with Furniture products.
+- Continue supporting Technology products because of their strong sales and profit contribution.
+- Maintain the performance of Office Supplies by focusing on products with healthy profit margins.
+- Investigate Furniture pricing, product costs and discount practices.
+- Identify Furniture products that generate low or negative profits and evaluate whether their pricing or cost structure needs adjustment.
 
-5. Regional Sales and Profit Analysis
+## 5. Regional Sales and Profit Analysis
 
 The business operates across four regions.
 
-Region	Sales	Profit	Profit Margin
-West	$739,813.61	$110,798.82	14.98%
-East	$691,828.17	$94,883.26	13.71%
-Central	$503,170.67	$39,865.31	7.92%
-South	$391,721.90	$46,749.43	11.93%
+| Region | Sales | Profit | Profit Margin |
+|---|---:|---:|---:|
+| West | $739,813.61 | $110,798.82 | 14.98% |
+| East | $691,828.17 | $94,883.26 | 13.71% |
+| Central | $503,170.67 | $39,865.31 | 7.92% |
+| South | $391,721.90 | $46,749.43 | 11.93% |
 
-Business Insights:
+### Business Insights
 
-West recorded the highest sales and profit.
-East also showed strong overall performance.
-Central generated more sales than South but earned less profit.
-Central had the lowest profit margin among all four regions.
+- West recorded the highest sales and profit among all four regions.
+- East also demonstrated strong profitability with a margin of 13.71%.
+- Central generated more sales than South but earned less profit.
+- Central had the lowest regional profit margin at 7.92%.
+- South generated lower sales than Central but achieved a higher profit margin.
 
-Recommendation:
+### Recommendations
 
-The business should maintain its performance in the West and East regions while investigating the reasons behind lower profitability in the Central region.
+- Maintain strong business performance in the West and East regions.
+- Investigate the reasons behind Central's lower profit margin.
+- Review product mix, discount levels and operating costs in Central.
+- Evaluate the factors contributing to South's better margin despite lower sales.
 
-6. Customer Segment Analysis
+## 6. Customer Segment Analysis
 
-The sales and profit performance of different customer segments is shown below.
+The sales and profit performance of the three customer segments is shown below.
 
-Segment	Sales	Profit	Profit Margin
-Consumer	$1,170,659.79	$136,371.45	11.65%
-Corporate	$715,806.13	$94,249.64	13.17%
-Home Office	$440,068.43	$61,675.73	14.02%
+| Segment | Sales | Profit | Profit Margin |
+|---|---:|---:|---:|
+| Consumer | $1,170,659.79 | $136,371.45 | 11.65% |
+| Corporate | $715,806.13 | $94,249.64 | 13.17% |
+| Home Office | $440,068.43 | $61,675.73 | 14.02% |
 
-Business Insights:
+### Business Insights
 
-Consumer contributed the highest sales and total profit.
-Corporate generated a higher profit margin than Consumer.
-Home Office generated the lowest sales but had the highest profit margin.
-Consumer customers are an important contributor to overall revenue.
+- Consumer contributed the highest sales and total profit.
+- Corporate generated a higher profit margin than Consumer.
+- Home Office generated the lowest sales but achieved the highest profit margin at 14.02%.
+- Consumer is the largest contributor to overall revenue, while Home Office demonstrates stronger profitability relative to its sales.
 
-Recommendation:
+### Recommendations
 
-The business should focus on retaining Consumer customers while exploring opportunities to increase sales from Corporate and Home Office customers.
+- Focus on retaining Consumer customers because they contribute the largest share of sales.
+- Explore opportunities to increase Corporate sales while maintaining its profitability.
+- Identify opportunities to expand Home Office sales without reducing its comparatively higher profit margin.
+- Develop customer-segment-specific marketing strategies based on purchasing behaviour.
 
-7. Monthly Sales Analysis
+## 7. Monthly Sales Analysis
 
-Monthly sales were calculated by combining the sales of the same calendar month across all four years.
+Monthly sales were calculated by combining sales from the same calendar month across all four years.
 
-Month	Total Sales
-January	$96,069.52
-February	$59,751.25
-March	$210,672.09
-April	$138,098.75
-May	$158,765.03
-June	$153,460.00
-July	$149,001.71
-August	$161,821.92
-September	$308,883.67
-October	$207,126.26
-November	$352,665.99
-December	$330,218.18
+| Month | Total Sales |
+|---|---:|
+| January | $96,069.52 |
+| February | $59,751.25 |
+| March | $210,672.09 |
+| April | $138,098.75 |
+| May | $158,765.03 |
+| June | $153,460.00 |
+| July | $149,001.71 |
+| August | $161,821.92 |
+| September | $308,883.67 |
+| October | $207,126.26 |
+| November | $352,665.99 |
+| December | $330,218.18 |
 
-Business Insights:
+### Business Insights
 
-November recorded the highest combined monthly sales.
-December recorded the second-highest sales.
-September also showed strong sales performance.
-February recorded the lowest combined monthly sales.
+- November recorded the highest combined monthly sales.
+- December recorded the second-highest combined sales.
+- September also demonstrated strong sales performance.
+- February recorded the lowest combined monthly sales.
+- September, November and December were the strongest sales months based on the combined four-year figures.
 
-Recommendation:
+### Recommendations
 
-The business should prepare inventory and marketing campaigns in advance for September, November and December to take advantage of periods with higher sales.
+- Plan inventory and stock availability in advance for September, November and December.
+- Prepare marketing campaigns before periods with historically higher sales.
+- Review February sales performance to identify opportunities for improving demand.
+- Compare individual-year monthly trends before making seasonal inventory decisions.
 
-8. Yearly Sales and Profit Analysis
-Year	Sales	Profit
-2023	$494,040.21	$51,684.30
-2024	$472,993.03	$62,020.97
-2025	$613,933.58	$82,665.20
-2026	$745,567.53	$95,926.35
+## 8. Yearly Sales and Profit Analysis
 
-Business Insights:
+| Year | Sales | Profit |
+|---|---:|---:|
+| 2023 | $494,040.21 | $51,684.30 |
+| 2024 | $472,993.03 | $62,020.97 |
+| 2025 | $613,933.58 | $82,665.20 |
+| 2026 | $745,567.53 | $95,926.35 |
 
-Sales decreased by approximately 4.26% in 2024 compared with 2023.
-Despite lower sales in 2024, profit increased by approximately 20%.
-Sales increased by approximately 29.80% in 2025.
-Sales increased by approximately 21.44% in 2026.
-2026 recorded the highest sales and profit during the analysed period.
+### Business Insights
 
-Recommendation:
+- Sales decreased by approximately 4.26% in 2024 compared with 2023.
+- Despite the decrease in sales, profit increased by approximately 20.00% in 2024.
+- Sales increased by approximately 29.80% in 2025 compared with 2024.
+- Sales increased by approximately 21.44% in 2026 compared with 2025.
+- 2026 recorded the highest sales and profit during the analysed period.
+- Profit increased in each year across the analysed period.
 
-The business should identify the factors contributing to the improvement in sales and profitability after 2024 and use those findings to support future growth.
+### Recommendations
 
-9. Subcategory Profitability Analysis
+- Investigate the factors behind the improvement in profit during 2024 despite lower sales.
+- Identify the products, categories and regions contributing to growth in 2025 and 2026.
+- Continue monitoring yearly sales and profit margins to evaluate whether growth is sustainable.
+- Use historical performance to support future sales and inventory planning.
+
+## 9. Subcategory Profitability Analysis
 
 Some product subcategories generated significantly higher profits than others.
 
-Most Profitable Subcategories
-Subcategory	Profit
-Copiers	$56,093.94
-Phones	$45,050.83
-Accessories	$41,936.64
-Paper	$34,511.51
-Binders	$31,426.10
-Loss-Making Subcategories
-Subcategory	Profit
-Tables	-$17,753.21
-Bookcases	-$3,632.07
-Supplies	-$1,171.39
+### Most Profitable Subcategories
 
-Business Insights:
+| Subcategory | Profit |
+|---|---:|
+| Copiers | $56,093.94 |
+| Phones | $45,050.83 |
+| Accessories | $41,936.64 |
+| Paper | $34,511.51 |
+| Binders | $31,426.10 |
 
-Copiers generated the highest profit among all subcategories.
-Phones and Accessories also contributed significantly to total profit.
-Tables recorded the highest loss.
-Bookcases and Supplies also generated negative profits.
+### Loss-Making Subcategories
 
-Recommendation:
+| Subcategory | Profit |
+|---|---:|
+| Tables | -$17,753.21 |
+| Bookcases | -$3,632.07 |
+| Supplies | -$1,171.39 |
 
-The business should review the pricing, costs and discount strategies of loss-making subcategories, particularly Tables. It should also continue supporting products that generate higher profits.
+### Business Insights
 
-10. Discount and Profit Analysis
+- Copiers generated the highest profit among all analysed subcategories.
+- Phones and Accessories also contributed significantly to overall profitability.
+- Tables recorded the highest loss among the listed subcategories.
+- Bookcases and Supplies also generated negative profits.
+- The results show that profitability varies considerably across product subcategories.
+
+### Recommendations
+
+- Continue supporting profitable subcategories such as Copiers, Phones and Accessories.
+- Investigate the reasons behind losses in Tables, Bookcases and Supplies.
+- Review pricing, product costs and discount practices for loss-making products.
+- Evaluate whether changes in product pricing or promotional strategies can improve profitability.
+
+## 10. Discount and Profit Analysis
 
 The analysis identified a negative correlation of approximately -0.219 between discount and profit.
 
-Average Profit by Discount
-Discount	Average Profit
-0%	$66.34
-10%	$94.79
-15%	$27.29
-20%	$24.58
-30%	-$45.71
-50%	-$310.70
+### Average Profit by Discount Level
 
-Business Insights:
+| Discount | Average Profit |
+|---|---:|
+| 0% | $66.34 |
+| 10% | $94.79 |
+| 15% | $27.29 |
+| 20% | $24.58 |
+| 30% | -$45.71 |
+| 50% | -$310.70 |
 
-Lower discount levels generally showed better average profitability than several higher discount levels.
-Average profit became negative at discount levels of 30% and above in the listed groups.
-The 50% discount group recorded an average loss of $310.70.
-The negative correlation suggests that higher discounts are generally associated with lower profits.
+### Business Insights
 
-However, correlation does not prove that discounts alone cause losses. Product type, pricing, quantity and other factors may also influence profitability.
+- The average profit was positive across the listed discount groups up to 20%.
+- The 30% and 50% discount groups recorded negative average profit.
+- The 50% discount group recorded the lowest average profit at -$310.70.
+- The correlation of approximately -0.219 indicates a weak negative relationship between discount and profit.
+- Higher discounts were generally associated with lower profitability in the analysed data.
 
-Recommendation:
+**Important Interpretation:**
 
-The business should carefully review high-discount transactions and evaluate whether discounts are generating enough additional sales to justify their impact on profit.
+Correlation does not prove that discounts alone cause losses. Product category, selling price, quantity, product costs and other factors may also influence profitability.
 
-11. Key Business Findings
+The average profit figures should also be interpreted in the context of the number of records in each discount group.
 
-Based on the analysis, the following findings were identified:
+### Recommendations
 
-The business generated $2.32 million in sales and $292,296.81 in profit.
-Technology was the highest-performing category in both sales and profit.
-Furniture had the lowest category profit margin at 2.61%.
-West recorded the highest regional sales and profit.
-Central had the lowest regional profit margin at 7.92%.
-Consumer contributed the highest total sales and profit.
-Home Office had the highest customer-segment profit margin at 14.02%.
-November recorded the highest combined monthly sales.
-2026 recorded the highest yearly sales and profit.
-Copiers generated the highest profit among the analysed subcategories.
-Tables recorded the highest subcategory loss.
-Higher discount levels were generally associated with lower average profits.
-12. Business Recommendations
+- Review transactions involving discounts of 30% and above.
+- Identify which products and categories are most affected by high discounts.
+- Evaluate whether the additional sales generated by discounts justify their impact on profit.
+- Monitor discount performance alongside sales volume and profit margin.
+- Avoid making discount decisions based only on sales growth.
+
+## 11. Key Business Findings
+
+The analysis identified the following important findings:
+
+1. The business generated approximately $2.33 million in sales and $292,296.81 in profit.
+2. Technology was the highest-performing category in both sales and profit.
+3. Furniture had the lowest category profit margin at 2.61%.
+4. West recorded the highest regional sales and profit.
+5. Central had the lowest regional profit margin at 7.92%.
+6. Consumer contributed the highest total sales and profit.
+7. Home Office had the highest customer-segment profit margin at 14.02%.
+8. November recorded the highest combined monthly sales.
+9. 2026 recorded the highest yearly sales and profit.
+10. Copiers generated the highest profit among the analysed subcategories.
+11. Tables recorded the highest loss among the listed subcategories.
+12. Higher discount levels were generally associated with lower average profits.
+
+## 12. Business Recommendations
 
 Based on the findings, the following actions can help improve business performance:
 
-Focus on Technology: Continue promoting Technology products because they generate the highest sales and profit.
-Improve Furniture Profitability: Review pricing, costs and discount strategies to improve the low profit margin.
-Strengthen Regional Performance: Maintain the strong performance of West and East while investigating lower profitability in Central.
-Retain Consumer Customers: Focus on customer retention while exploring growth opportunities in Corporate and Home Office segments.
-Prepare for High-Sales Months: Plan inventory and marketing campaigns before September, November and December.
-Review Loss-Making Products: Investigate the reasons behind losses in Tables, Bookcases and Supplies.
-Control Discounts: Evaluate high-discount transactions to protect overall profitability.
-Promote Profitable Products: Continue supporting subcategories such as Copiers, Phones and Accessories.
-13. Conclusion
+| Area | Recommended Action |
+|---|---|
+| Technology | Continue supporting high-performing Technology products. |
+| Furniture | Review pricing, product costs and discount strategies to improve profitability. |
+| Regional Performance | Investigate lower profitability in the Central region. |
+| Customer Segments | Retain Consumer customers and explore growth opportunities in Corporate and Home Office. |
+| Monthly Sales | Prepare inventory and marketing campaigns before high-sales months. |
+| Yearly Performance | Identify factors contributing to improved sales and profit in recent years. |
+| Loss-Making Products | Review Tables, Bookcases and Supplies to understand their negative profitability. |
+| Discount Strategy | Evaluate high-discount transactions and their impact on profit. |
+| Profitable Products | Continue supporting subcategories such as Copiers, Phones and Accessories. |
 
-This project helped analyse retail sales and profitability across different categories, regions, customer segments and product subcategories.
+## 13. Conclusion
 
-The analysis showed that Technology products, the West region and Consumer customers contributed significantly to business performance.
+This project analysed retail sales and profitability across product categories, regions, customer segments, months, years and product subcategories.
 
-It also identified important areas for improvement, including Furniture profitability, Central region performance, loss-making subcategories and high discount levels.
+The analysis identified Technology, the West region and Consumer customers as major contributors to business performance.
 
-Overall, the project demonstrates how Python, Excel and Power BI can be used to transform retail data into meaningful business insights and support better business decisions.
+It also highlighted important areas requiring attention, including low Furniture profitability, weaker performance in the Central region, loss-making product subcategories and the negative association between higher discounts and average profit.
+
+The findings demonstrate how Python, Pandas, NumPy, Excel and Power BI can be used to analyse retail data, identify business trends and develop actionable recommendations.
+
+Overall, this project demonstrates practical skills in data cleaning, exploratory data analysis, KPI calculation, data visualization, dashboard development and business reporting.
+
+---
+
+## Important Data Note
+
+The total profit is reported as $292,296.81 in the overall KPI calculation. Some displayed category, regional, segment and yearly profit figures add up to $292,296.82 because of a one-cent rounding difference.
+
+The unrounded values from the source dataset should be used for final reconciliation. Small differences in displayed totals may occur when individual figures are rounded to two decimal places.
+
+The analysis covers the period stated in the dataset overview. The date range should be verified against the raw Order Date column before publication.
+
+**Dataset Limitation:** The findings describe the supplied dataset and should not automatically be treated as representative of all retail businesses or future market conditions.
